@@ -1,0 +1,3 @@
+server int sv_reviveMe_bleed = 1050;
+server int sv_reviveMe_revive = 350;
+server bool sv_reviveMe_keepBleeding = false;

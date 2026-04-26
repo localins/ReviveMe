@@ -1,0 +1,3 @@
+gameInfo {
+	addEventHandlers = "ReviveMe"
+}

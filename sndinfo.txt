@@ -1,0 +1,9 @@
+ReviveMe/in "sounds/RM_IN.ogg"
+$attenuation ReviveMe/in 0.5
+ReviveMe/loop "sounds/RM_LOOP.ogg"
+ReviveMe/out "sounds/RM_OUT.ogg"
+$attenuation ReviveMe/out 0.5
+
+ReviveMe/shoot "sounds/RM_SHOOT.lmp"
+ReviveMe/shootfar "sounds/RM_SHFAR.lmp"
+$attenuation ReviveMe/shootfar 0.5

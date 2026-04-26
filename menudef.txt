@@ -1,0 +1,11 @@
+optionMenu "ReviveMeOptions" {
+	title "ReviveMe Options"
+    slider "Bleed Out Time", "sv_reviveMe_bleed", 350, 2100, 10
+	slider "Reviving Time", "sv_reviveMe_revive", 175, 700, 10
+	option "Bleed While Being Revived", "sv_reviveMe_keepBleeding", "YesNo"
+}
+
+addOptionMenu "OptionsMenu" {
+    staticText ""
+    submenu "ReviveMe Options", "ReviveMeOptions"
+}
